@@ -1,0 +1,6 @@
+Breadcrumbs 'RHIThread'
+ - RayTracingDynamicGeometry
+ - Scene
+ - RenderGraphExecute - /ViewFamilies
+ - SceneRender - ViewFamilies
+ - Frame 15176

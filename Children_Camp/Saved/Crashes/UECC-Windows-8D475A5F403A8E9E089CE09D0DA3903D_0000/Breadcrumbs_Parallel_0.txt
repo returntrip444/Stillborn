@@ -1,0 +1,10 @@
+Breadcrumbs 'Parallel'
+ - NodeAndClusterCull
+ - NoOcclusionPass
+ - Nanite::DrawGeometry
+ - Nanite::RasterizeLumenCards
+ - LumenSceneUpdate: 298 card captures 0.156M texels
+ - Scene
+ - RenderGraphExecute - /ViewFamilies
+ - SceneRender - ViewFamilies
+ - Frame 1888

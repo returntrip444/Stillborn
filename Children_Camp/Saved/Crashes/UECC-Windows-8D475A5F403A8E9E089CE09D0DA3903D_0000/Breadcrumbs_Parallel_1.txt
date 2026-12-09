@@ -1,0 +1,6 @@
+Breadcrumbs 'Parallel'
+ - ComputeLightGrid
+ - Scene
+ - RenderGraphExecute - /ViewFamilies
+ - SceneRender - ViewFamilies
+ - Frame 1888
